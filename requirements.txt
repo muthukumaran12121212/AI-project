@@ -1,0 +1,8 @@
+
+flask
+google-genai
+python-dotenv
+pypdf
+python-docx
+flask-cors
+gunicorn

@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>ResumeAI</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#analyzer">Analyzer</a>
+            <a href="#features">Features</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Make Your Resume <span>Job Ready</span></h1>
+        <p>Analyze your resume with AI and improve your chances of getting hired.</p>
+        <a href="#analyzer" class="btn">Analyze My Resume</a>
+    </section>
+
+    <section class="analyzer" id="analyzer">
+        <h2>AI Resume Analyzer</h2>
+        <p>Upload your resume and enter your target job details.</p>
+
+        <form id="resumeForm">
+
+            <label>Upload Resume (PDF or DOCX)</label>
+            <input type="file" id="resume" accept=".pdf,.docx" required>
+
+            <label>Target Job Role</label>
+            <input type="text" id="job_role"
+                   placeholder="Example: Python Developer" required>
+
+            <label>Job Description</label>
+            <textarea id="job_description"
+                placeholder="Paste the job description here..."></textarea>
+
+            <button type="submit" id="analyzeBtn">
+                Analyze Resume
+            </button>
+
+        </form>
+
+        <div id="loading" hidden>Analyzing your resume...</div>
+
+        <div id="results" hidden>
+            <h2>Analysis Results</h2>
+            <h3>ATS Score: <span id="score"></span></h3>
+
+            <h3>Matched Skills</h3>
+            <ul id="matched"></ul>
+
+            <h3>Missing Skills</h3>
+            <ul id="missing"></ul>
+
+            <h3>Strengths</h3>
+            <ul id="strengths"></ul>
+
+            <h3>Weaknesses</h3>
+            <ul id="weaknesses"></ul>
+
+            <h3>Suggestions</h3>
+            <ul id="suggestions"></ul>
+
+            <h3>Keywords</h3>
+            <ul id="keywords"></ul>
+
+            <h3>AI Feedback</h3>
+            <p id="feedback"></p>
+        </div>
+
+        <p id="error" class="error"></p>
+    </section>
+
+    <section id="features" class="features">
+        <h2>Why Choose ResumeAI?</h2>
+        <div class="feature-grid">
+            <div class="feature">AI Resume Analysis</div>
+            <div class="feature">ATS Score Checking</div>
+            <div class="feature">Skill Gap Detection</div>
+            <div class="feature">Resume Improvement Tips</div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 ResumeAI | AI Powered Resume Analyzer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
